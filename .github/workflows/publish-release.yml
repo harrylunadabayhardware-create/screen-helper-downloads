@@ -1,0 +1,34 @@
+name: Publish approved Screen Helper package
+on:
+  push:
+    branches: [main]
+    paths: ['package/**', '.github/workflows/publish-release.yml']
+permissions:
+  contents: write
+concurrency:
+  group: screen-helper-approved-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify package
+        working-directory: package
+        run: |
+          sha256sum -c SHA256SUMS.txt
+          unzip -t 'Screen Helper.zip'
+          test "$(unzip -Z1 'Screen Helper.zip' | sort)" = "$(printf '%s\n' START-HERE.txt ScreenHelper.exe | sort)"
+      - name: Publish release without replacing older releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=v1.1.0-preview.6
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists. Existing assets will not be overwritten."
+          else
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Screen Helper 1.1.0 Preview 6" --notes "Approved preview build. Admin can check for updates and verify package downloads; manual installation only. Automated Windows checks passed; live store/security behavior not verified." "package/Screen Helper.zip" package/START-HERE.txt package/SHA256SUMS.txt
+          fi

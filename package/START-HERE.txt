@@ -1,0 +1,27 @@
+SCREEN HELPER — QUICK START
+1.1.0-preview.6 | December 30, 2026
+
+In-app reference: Screen Helper Help (clerks); Admin > Employee & Admin Guide (two-tab reference).
+EMPLOYEES
+1. Extract the ZIP. Open ScreenHelper.exe.
+2. Pick the job type, enter dimensions, mesh, frame (new builds only), accessories and quantities. Add screens if needed. Review the Work summary.
+3. To place plungers, use Place plungers on that screen. Click Send to Point of Sale; new builds default to printing, and rescreens prepare without printing unless you request sheets. You can also drag plunger markers on the customer-sheet preview.
+4. In Eagle, open or create the customer's special order, then click the empty Item/SKU field.
+5. Press Ctrl+Shift+F8. Do not change windows while it enters the lines. Esc stops an entry in progress.
+6. Review every POS line and click OK on the completion notice. Do not resend until you've checked what was already entered.
+7. Order history lets you review, print or save a PDF of one screen at a time. Add optional customer name, phone or Eagle order number, then click Save details. Only filled values print beside the screen count.
+8. The new close confirmation is on by default. Click No to keep Screen Helper open.
+
+ADMINS / STORE MANAGERS
+- Open Admin using the store's authorized sign-in.
+- Store defaults: set starting job, mesh, notes, POS speed, and Confirm before closing Screen Helper. Save applies the changes; Cancel discards them.
+- Labor: set labor SKUs, size cutoffs and Down counts for your register.
+- Catalog: review frame, mesh, and accessory SKUs/default quantities.
+- Printout > Edit printout: select South Bay, Lunada Bay, Bay Hardware (Seal Beach), Craftwood or No logo, or import a PNG/JPG. Check, edit or clear the prefilled store address, phone and website; Save keeps the printout changes.
+- Advanced: customize keys or quantity rules only if needed; use Preview current order before testing at POS.
+- Import / export: transfer a reviewed settings profile to another register. This does not transfer order history.
+- Check for Updates: manually check the official release. Download verified ZIP saves only the checked package; nothing installs, extracts or runs automatically. Keep store endpoint protection active.
+- Settings save per Windows account; updating the EXE in its existing folder preserves its local history. Keep the previous executable and back up %LOCALAPPDATA%\ScreenHelperNative before updating.
+- Test a new build, rescreen, door, printout and cancellation at each store using a test special order before live use.
+
+This unsigned preview compiled successfully; automated Windows tests are not yet verified. Keep endpoint protection active. If blocked, contact your authorized IT/Epicor support for the approval process.
