@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1.0-preview.6",
+  "tag": "v1.1.0-preview.6",
+  "downloadUrl": "https://github.com/harrylunadabayhardware-create/screen-helper-downloads/releases/download/v1.1.0-preview.6/Screen.Helper.zip",
+  "sha256": "93793b726f92d51e03c703bab5b63da2a7095f82ab7b1c4d7206d2e7b61bd99b",
+  "sizeBytes": 419969,
+  "notes": "Admin-only Check for Updates with verified manual ZIP download. Includes draggable plunger placement, optional saved customer details in printouts, verified store presets, simplified Help and individual History printing. Automated Windows checks passed; test live POS and printer behavior on authorized store PCs."
+}
