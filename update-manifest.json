@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0-preview.6",
-  "tag": "v1.1.0-preview.6",
-  "downloadUrl": "https://github.com/harrylunadabayhardware-create/screen-helper-downloads/releases/download/v1.1.0-preview.6/Screen.Helper.zip",
-  "sha256": "93793b726f92d51e03c703bab5b63da2a7095f82ab7b1c4d7206d2e7b61bd99b",
-  "sizeBytes": 419969,
-  "notes": "Admin-only Check for Updates with verified manual ZIP download. Includes draggable plunger placement, optional saved customer details in printouts, verified store presets, simplified Help and individual History printing. Automated Windows checks passed; test live POS and printer behavior on authorized store PCs."
+  "version": "1.1.0-preview.7",
+  "tag": "v1.1.0-preview.7",
+  "downloadUrl": "https://github.com/harrylunadabayhardware-create/screen-helper-downloads/releases/download/v1.1.0-preview.7/Screen.Helper.zip",
+  "sha256": "724b823dcd6cc2a9307fabc426c3140890fb26949f287fe4df9fe57809e640fd",
+  "sizeBytes": 424979,
+  "notes": "Adds explicit Admin-only in-place installation of future verified updates. Same-folder replacement preserves settings and order history, retains an executable backup, and does not launch automatically. First upgrade from Preview 6: close the app and replace ScreenHelper.exe in its existing folder. Exact Windows-tested executable."
 }
