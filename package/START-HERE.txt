@@ -1,5 +1,5 @@
 SCREEN HELPER — QUICK START
-1.1.0-preview.6 | December 30, 2026
+1.1.0-preview.7 | December 30, 2026
 
 In-app reference: Screen Helper Help (clerks); Admin > Employee & Admin Guide (two-tab reference).
 EMPLOYEES
@@ -20,8 +20,8 @@ ADMINS / STORE MANAGERS
 - Printout > Edit printout: select South Bay, Lunada Bay, Bay Hardware (Seal Beach), Craftwood or No logo, or import a PNG/JPG. Check, edit or clear the prefilled store address, phone and website; Save keeps the printout changes.
 - Advanced: customize keys or quantity rules only if needed; use Preview current order before testing at POS.
 - Import / export: transfer a reviewed settings profile to another register. This does not transfer order history.
-- Check for Updates: manually check the official release. Download verified ZIP saves only the checked package; nothing installs, extracts or runs automatically. Keep store endpoint protection active.
+- Check for Updates: manually check the official release. Download verified ZIP saves a checked copy. Install update replaces ScreenHelper.exe in the existing folder after you finish/clear the current order, save Admin edits and explicitly approve closing. Reopen normally when it finishes; no automatic launch. Settings/history are untouched and a backup of the old EXE is retained. Keep endpoint protection active.
 - Settings save per Windows account; updating the EXE in its existing folder preserves its local history. Keep the previous executable and back up %LOCALAPPDATA%\ScreenHelperNative before updating.
 - Test a new build, rescreen, door, printout and cancellation at each store using a test special order before live use.
 
-This unsigned preview compiled successfully; automated Windows tests are not yet verified. Keep endpoint protection active. If blocked, contact your authorized IT/Epicor support for the approval process.
+This unsigned preview passed automated Windows regression and in-place update handoff tests; the included executable passed a Microsoft Defender scan on the Windows test runner. Keep endpoint protection active. If blocked, contact your authorized IT/Epicor support for the approval process.

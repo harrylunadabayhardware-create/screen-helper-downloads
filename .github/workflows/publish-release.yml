@@ -26,9 +26,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          tag=v1.1.0-preview.6
+          tag=v1.1.0-preview.7
           if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             echo "Release already exists. Existing assets will not be overwritten."
           else
-            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Screen Helper 1.1.0 Preview 6" --notes "Approved preview build. Admin can check for updates and verify package downloads; manual installation only. Automated Windows checks passed; live store/security behavior not verified." "package/Screen Helper.zip" package/START-HERE.txt package/SHA256SUMS.txt
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Screen Helper 1.1.0 Preview 7" --notes "Approved preview build. Admin can verify downloads and explicitly install future updates in the existing folder, preserving history and a backup. First upgrade from earlier versions is manual, in the same folder. Exact Windows-tested executable; live store/security behavior not verified." "package/Screen Helper.zip" package/START-HERE.txt package/SHA256SUMS.txt
           fi
